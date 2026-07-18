@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://VOTRE-UTILISATEUR.github.io/isfps-leader/sitemap.xml
+Sitemap: https://htkuhan.github.io/ISFPS-LEADER/sitemap.xml
