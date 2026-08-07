@@ -1,0 +1,29 @@
+{
+  "candidatures": [
+    {
+      "id": 1,
+      "reference": "ISFPS-2026-89421",
+      "fullName": "Miora Razafindrabe",
+      "phone": "034 15 67 045",
+      "email": "miora.razaf@gmail.com",
+      "program": "Master en Droit Public",
+      "campus": "Tanjombato (Antananarivo)",
+      "message": "Dossier soumis pour le Master 1 Droit Public.",
+      "status": "Admis",
+      "createdAt": "2026-08-07T13:01:56.006Z"
+    },
+    {
+      "id": 2,
+      "reference": "ISFPS-2026-74129",
+      "fullName": "Haja Andriamahefa",
+      "phone": "033 12 88 994",
+      "email": "haja.andriam@yahoo.mg",
+      "program": "Licence en Administration Publique",
+      "campus": "67HA Sud (Antananarivo)",
+      "message": "Souhaite rejoindre les cours du soir.",
+      "status": "En traitement",
+      "createdAt": "2026-08-07T13:01:56.007Z"
+    }
+  ],
+  "contactMessages": []
+}
